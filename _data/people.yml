@@ -40,7 +40,7 @@
 
 - name: "Iman"
   role: "2026 Summer intern"
-  group: "current_board"
+  group: "former"
   image: "/assets/images/board_images/iman.png"
   image_alt: "Iman"
   bio:
